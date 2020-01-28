@@ -35,7 +35,7 @@ install sbcl
  sudo apt-get install sbcl
 #+end_src
 
-
+[[images/install/003_obv_install.png]]
 [[file:images/install/003_obv_install.png][Install Sbcl]]
 
 
