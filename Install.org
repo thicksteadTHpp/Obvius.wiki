@@ -29,7 +29,7 @@ We need to install
 If you are on Ubuntu open up a terminal and type
 
 
-[[images/install/001_obv_install.png][Terminal]]
+[[images/install/001_obv_install.png]]
 
 install sbcl
 #+begin_src 
@@ -38,7 +38,7 @@ install sbcl
 
 
 
-[[images/install/003_obv_install.png][Install Sbcl]]
+[[images/install/003_obv_install.png]]
 
 
 after that install Git a version control tool.
@@ -59,7 +59,7 @@ https://www.quicklisp.org/beta
 
 
 
-[[images/install/004_obv_install.png][Quicklisp page]]
+[[images/install/004_obv_install.png]]
 
 
 Click on the download link for the quicklisp-lisp file
@@ -69,7 +69,7 @@ https://beta.quicklisp.org/quicklisp.lisp
 and save it in your home directory.
 
 
-[[images/install/005_obv_install.png][Save quicklisp.lisp]]
+[[images/install/005_obv_install.png]]
 
 
 start sbcl form your home directory (or the directory you stored the
@@ -106,7 +106,7 @@ close sbcl by
 #+end_src
 
 
-[[images/install/006_obv_install.png][Initialize Quicklisp]]
+[[images/install/006_obv_install.png]]
 
 *** Emacs
 The next thing is to install Emacs the editor of Choice for Common
@@ -118,7 +118,7 @@ Open a terminal and type
 #+end_src
 
 
-[[images/install/002_obv_install.png][Install EMACS]]
+[[images/install/002_obv_install.png]]
 
 
 
@@ -138,7 +138,7 @@ Otherwise take the following steps
 Start Emacs
 
 
-[[images/install/007_obv_install.png][Start Emacs]]
+[[images/install/007_obv_install.png]]
 
 when emacs has started type
 
@@ -151,7 +151,7 @@ RETURN
 
 
 
-[[images/install/023_obv_install.png][Package install]]
+[[images/install/023_obv_install.png]]
 
 
 if this works fine - go to Start Slime
@@ -159,7 +159,7 @@ if this works fine - go to Start Slime
 sometimes the following error occurs,  
 
 
-[[images/install/009_obv_install.png][Package Failure]]
+[[images/install/009_obv_install.png]]
 
 
 if it does switch to the *scratch* buffer in Emacs with C-x *scratch* RET. You know already 
@@ -173,7 +173,7 @@ In the scratch buffer type the following
 
 
 
-[[images/install/008_obv_install.png][Package intitialize from *scratch*]]
+[[images/install/008_obv_install.png]]
 
 
 place the cursor directly behind the closing parenthesis and type C-x
@@ -191,7 +191,7 @@ again place the cursor directly behind the closing paren and press C-x
 C-e again.
 
 
-[[images/install/010_obv_install.png][melpa packages]]
+[[images/install/010_obv_install.png]]
 
 Then again try
 #+begin_src 
@@ -223,11 +223,11 @@ In the *scratch* buffer type M-x slime and the following
 screen should occur
 
 
-[[images/install/011_obv_install.png][Start SLIME]]
+[[images/install/011_obv_install.png]]
 
 and after a while the REPL (Read Eval Print Loop) occurs. Switch to the Repl buffer.
 
-[[images/install/013_obv_install.png][SLIME REPL]]
+[[images/install/013_obv_install.png]]
 
 
 *** Load Obvius
@@ -242,7 +242,7 @@ projects
 cd quicklisp/local-projects/
 #+end_src
 
-[[images/install/014_obv_install.png][local-projects directory]]
+[[images/install/014_obv_install.png]]
 
 
 then copy the following command or type it
@@ -252,7 +252,7 @@ then copy the following command or type it
 #+end_src
 
 
-[[images/install/015_obv_install.png][git clone]]
+[[images/install/015_obv_install.png]]
 
 
 This will download the Obvius source files to a place where Quicklisp can find it.
@@ -268,11 +268,11 @@ To load Obvius go to the REPL in EMACS and type
 #+end_src
 
 
-[[images/install/017_obv_install.png][load Obvius]]
+[[images/install/017_obv_install.png]]
 
 You will see a lot of downloads and compiling. After all went well you should see following screen.
 
-[[images/install/018_obv_install.png][Obvius loaded]]
+[[images/install/018_obv_install.png]]
 
 
 Now switch into the Obvius package by typing
@@ -295,7 +295,7 @@ You should see that the prompt has changed to OBV>. Now load some test images fr
 #+end_src
 
 
-[[images/install/020_obv_install.png][(make-test-images)]]
+[[images/install/020_obv_install.png]]
 
 Now test the grapics backend by displaying one of the images. Type
 
@@ -304,10 +304,10 @@ Now test the grapics backend by displaying one of the images. Type
 #+end_src
 
 
-[[images/install/021_obv_install.png][(display einstein)]]
+[[images/install/021_obv_install.png]]
 
 and press RETURN. After that you should see somthing like that:
 
-[[images/install/023_obv_install.png][Einstein]]
+[[images/install/022_obv_install.png]]
 
 From here you should walk through the tutorials.
