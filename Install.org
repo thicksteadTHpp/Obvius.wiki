@@ -308,6 +308,8 @@ Now test the grapics backend by displaying one of the images. Type
 
 and press RETURN. After that you should see somthing like that:
 
+
 [[images/install/022_obv_install.png]]
+
 
 From here you should walk through the tutorials.
