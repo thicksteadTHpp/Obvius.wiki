@@ -28,12 +28,14 @@ We need to install
 
 If you are on Ubuntu open up a terminal and type
 
+
 [[images/install/001_obv_install.png][Terminal]]
 
 install sbcl
 #+begin_src 
  sudo apt-get install sbcl
 #+end_src
+
 
 
 [[images/install/003_obv_install.png][Install Sbcl]]
@@ -56,7 +58,9 @@ Open firefox (or a browser of your choice) and go to:
 https://www.quicklisp.org/beta
 
 
+
 [[images/install/004_obv_install.png][Quicklisp page]]
+
 
 Click on the download link for the quicklisp-lisp file
 
@@ -64,7 +68,9 @@ https://beta.quicklisp.org/quicklisp.lisp
 
 and save it in your home directory.
 
+
 [[images/install/005_obv_install.png][Save quicklisp.lisp]]
+
 
 start sbcl form your home directory (or the directory you stored the
 quicklisp file)
@@ -99,8 +105,8 @@ close sbcl by
   (quit)
 #+end_src
 
-[[images/install/006_obv_install.png][Initialize Quicklisp]]
 
+[[images/install/006_obv_install.png][Initialize Quicklisp]]
 
 *** Emacs
 The next thing is to install Emacs the editor of Choice for Common
@@ -111,7 +117,9 @@ Open a terminal and type
  sudo apt-get install emacs
 #+end_src
 
+
 [[images/install/002_obv_install.png][Install EMACS]]
+
 
 
 close the terminal and start emacs 
@@ -129,6 +137,7 @@ Otherwise take the following steps
 
 Start Emacs
 
+
 [[images/install/007_obv_install.png][Start Emacs]]
 
 when emacs has started type
@@ -141,6 +150,7 @@ where M-x means hold down <ALt>-key and <x>-key together. RET means
 RETURN
 
 
+
 [[images/install/023_obv_install.png][Package install]]
 
 
@@ -148,7 +158,9 @@ if this works fine - go to Start Slime
 
 sometimes the following error occurs,  
 
+
 [[images/install/009_obv_install.png][Package Failure]]
+
 
 if it does switch to the *scratch* buffer in Emacs with C-x *scratch* RET. You know already 
 C-x means hold down <Control> and x together.
@@ -160,8 +172,8 @@ In the scratch buffer type the following
  #+end_src
 
 
-[[images/install/008_obv_install.png][Package intitialize from *scratch*]]
 
+[[images/install/008_obv_install.png][Package intitialize from *scratch*]]
 
 
 place the cursor directly behind the closing parenthesis and type C-x
@@ -178,8 +190,8 @@ After that type
 again place the cursor directly behind the closing paren and press C-x
 C-e again.
 
-[[images/install/010_obv_install.png][melpa packages]]
 
+[[images/install/010_obv_install.png][melpa packages]]
 
 Then again try
 #+begin_src 
@@ -210,12 +222,12 @@ place the cursor behind the closing parenthesis and evaluate by C-x C-e.
 In the *scratch* buffer type M-x slime and the following
 screen should occur
 
+
 [[images/install/011_obv_install.png][Start SLIME]]
 
 and after a while the REPL (Read Eval Print Loop) occurs. Switch to the Repl buffer.
 
 [[images/install/013_obv_install.png][SLIME REPL]]
-
 
 
 *** Load Obvius
@@ -239,7 +251,9 @@ then copy the following command or type it
    git clone https://github.com/thicksteadTHpp/Obvius.git
 #+end_src
 
+
 [[images/install/015_obv_install.png][git clone]]
+
 
 This will download the Obvius source files to a place where Quicklisp can find it.
 
@@ -253,11 +267,13 @@ To load Obvius go to the REPL in EMACS and type
 (ql:quickload "obvius")
 #+end_src
 
+
 [[images/install/017_obv_install.png][load Obvius]]
 
 You will see a lot of downloads and compiling. After all went well you should see following screen.
 
 [[images/install/018_obv_install.png][Obvius loaded]]
+
 
 Now switch into the Obvius package by typing
 
@@ -269,6 +285,7 @@ Now switch into the Obvius package by typing
 
 and press RETURN.
 
+
 [[images/install/019_obv_install.png][Obvius package]]
 
 You should see that the prompt has changed to OBV>. Now load some test images from the obvius source code.
@@ -276,6 +293,7 @@ You should see that the prompt has changed to OBV>. Now load some test images fr
 #+begin_src 
 (make-test-images)
 #+end_src
+
 
 [[images/install/020_obv_install.png][(make-test-images)]]
 
@@ -285,10 +303,11 @@ Now test the grapics backend by displaying one of the images. Type
 (display einstein)
 #+end_src
 
+
 [[images/install/021_obv_install.png][(display einstein)]]
 
 and press RETURN. After that you should see somthing like that:
 
 [[images/install/023_obv_install.png][Einstein]]
 
-From her you should walk through the tutorials.
+From here you should walk through the tutorials.
