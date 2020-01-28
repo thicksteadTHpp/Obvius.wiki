@@ -28,7 +28,7 @@ We need to install
 
 If you are on Ubuntu open up a terminal and type
 
-[[file:images/install/001_obv_install.png][Terminal]]
+[[images/install/001_obv_install.png][Terminal]]
 
 install sbcl
 #+begin_src 
