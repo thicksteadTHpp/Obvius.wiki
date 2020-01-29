@@ -90,8 +90,6 @@ install quicklisp via
 [[images/install/029_obv_terminal_install.jpg]]
 
 
-[[images/install/030_obv_terminal_install.jpg]]
-
 and finally to load quicklisp every time you start sbcl
 
 #+begin_src 
