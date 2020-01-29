@@ -1,51 +1,40 @@
 * Installation
 
-In order to install Obvius you should have the following thibgs installed
+In order to install Obvius you should have the following things installed
  
  - a CommonLisp System e.g. SBCL
- - Emacs with SLIME or Sly
  - quicklisp
+ - git 
 
-If you want to install Obvius, the best for now is to download the repository and put
-it in your quicklisp/local-projects folder. I f you have no clue what i am talking about go the Vanilla
+If you want to install Obvius, the best for now is to download this repository and put
+it in your quicklisp/local-projects folder. I f you have no clue what i am talking about go to the Vanilla
 Install section.
 
 
 ** Vanilla Install
 
-This section assumes you have neither a CommonLisp system nor emacs and quicklisp installed.
-So first thing to make sure is you are not afraid of emacs and prepared to work with parenthesis.
+This section assumes you have neither a CommonLisp system nor git and quicklisp installed. The steps in this section
+have been tested witha fresh install of Ubuntu 18.04.3.
 
 We need to install
  1. Common Lisp
  2. Git
- 2. Quicklisp
- 3. Emacs
- 4. Sly/Slime
- 5. Obvius
+ 3. Quicklisp
+ 4. Obvius
 
 *** Common Lisp
 
 If you are on Ubuntu open up a terminal and type
 
-
-[[images/install/001_obv_install.png]]
+[[file:images/install/025_obv_terminal_install.jpg]]
 
 install sbcl
 #+begin_src 
- sudo apt-get install sbcl
+ sudo apt-get install sbcl git
 #+end_src
 
 
-
-[[images/install/003_obv_install.png]]
-
-
-after that install Git a version control tool.
-
-#+begin_src 
- sudo apt-get install git
-#+end_src
+[[file:images/install/026_obv_terminal_install.jpg]]
 
 
 *** Quicklisp
@@ -81,11 +70,16 @@ open a terminal and type:
   sbcl
 #+end_src
 
+[[file:images/install/027_obv_terminal_install.jpg]]
+
+
 in sbcl type
 
 #+begin_src 
   (load "quicklisp.lisp")
 #+end_src
+
+[[file:images/install/028_obv_terminal_install.jpg]]
 
 install quicklisp via
 
@@ -93,11 +87,18 @@ install quicklisp via
   (quicklisp-quickstart:install)
 #+end_src
 
+[[file:images/install/029_obv_terminal_install.jpg]]
+
+
+[[file:images/install/030_obv_terminal_install.jpg]]
+
 and finally to load quicklisp every time you start sbcl
 
 #+begin_src 
   (ql:add-to-init-file)
 #+end_src
+
+[[file:images/install/031_obv_terminal_install.jpg]]
 
 close sbcl by 
 
@@ -105,135 +106,12 @@ close sbcl by
   (quit)
 #+end_src
 
-
-[[images/install/006_obv_install.png]]
-
-*** Emacs
-The next thing is to install Emacs the editor of Choice for Common
-Lisp. Of course, you can choose any other editor that has REPL support.
-
-Open a terminal and type
-#+begin_src 
- sudo apt-get install emacs
-#+end_src
-
-
-[[images/install/002_obv_install.png]]
-
-
-
-close the terminal and start emacs 
-
-*** Install slime
-
-Slime is the REPL (Read-Eval-Print-Loop) which is the main interaction
-with Common Lisp.
-
-If you know how to install packages in emacs just follow the
-instructions here:
-https://common-lisp.net/project/slime/doc/html/Installation.html#Installation
-
-Otherwise take the following steps
-
-Start Emacs
-
-
-[[images/install/007_obv_install.png]]
-
-when emacs has started type
-
-#+begin_src 
- M-x package-install RET slime RET 
-#+end_src
-
-where M-x means hold down <ALt>-key and <x>-key together. RET means
-RETURN
-
-
-
-[[images/install/023_obv_install.png]]
-
-
-if this works fine - go to Start Slime
-
-sometimes the following error occurs,  
-
-
-[[images/install/009_obv_install.png]]
-
-
-if it does switch to the *scratch* buffer in Emacs with C-x *scratch* RET. You know already 
-C-x means hold down <Control> and x together.
-
-In the scratch buffer type the following
-
- #+begin_src 
-(package-initialize)
- #+end_src
-
-
-
-[[images/install/008_obv_install.png]]
-
-
-place the cursor directly behind the closing parenthesis and type C-x
-C-e. That is hold down Control together with x, release and then press
-Control together with e and release. 
-
-
-After that type 
-
-#+begin_src 
-(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
-#+end_src
-
-again place the cursor directly behind the closing paren and press C-x
-C-e again.
-
-
-[[images/install/010_obv_install.png]]
-
-Then again try
-#+begin_src 
- M-x package-install RET slime RET 
-#+end_src
-
-
-*** Start slime
-
-At first we must tell SLIME what CommonLisp implementatio we are using. So change to the *scratch* buffer (C-x b *scratch*)
-and type
-
-#+begin_src lisp
- (setq inferior-lisp-program "sbcl")
-#+end_src
-
-place the cursor directly behind the closing parenthesis and press C-x C-e.
-
-Additionally we coudl get a fancier REPL, for that type into the *scratch* buffer:
-
-#+begin_src 
-  (setq slime-contribs '(slime-fancy))
-#+end_src
-
-place the cursor behind the closing parenthesis and evaluate by C-x C-e.
-
-
-In the *scratch* buffer type M-x slime and the following
-screen should occur
-
-
-[[images/install/011_obv_install.png]]
-
-and after a while the REPL (Read Eval Print Loop) occurs. Switch to the Repl buffer.
-
-[[images/install/013_obv_install.png]]
+[[file:images/install/032_obv_terminal_install.jpg]]
 
 
 *** Load Obvius
 
-The first thing we have to do is to download the oObvius source files:
-You have two options to download the Obvius source files. 
+The first thing we have to do is to download the Obvius source files:
 
 Open up a terminal and go to the quicklisp directory with local
 projects
@@ -242,8 +120,7 @@ projects
 cd quicklisp/local-projects/
 #+end_src
 
-[[images/install/014_obv_install.png]]
-
+[[file:images/install/033_obv_terminal_install.jpg]]
 
 then copy the following command or type it
 
@@ -251,29 +128,47 @@ then copy the following command or type it
    git clone https://github.com/thicksteadTHpp/Obvius.git
 #+end_src
 
-
-[[images/install/015_obv_install.png]]
+[[file:images/install/034_obv_terminal_install.jpg]]
 
 
 This will download the Obvius source files to a place where Quicklisp can find it.
 
+
+[[file:images/install/034_obv_terminal_install.jpg]]
+
 *** Start Obvius
 
 When we load Obvius for the first time from the REPL quicklisp will download all dependencies which will take while.
+At first opena terminal in your home directory or go to you home directory with:
 
-To load Obvius go to the REPL in EMACS and type
+#+begin_src bash
+ cd
+#+end_src
+
+then start SBCL by
+
+#+begin_src bash
+sbcl
+#+end_src
+
+[[file:images/install/036_obv_terminal_install.jpg]]
+
+
+[[file:images/install/037_obv_terminal_install.jpg]]
+
+I SBCL type the following quicklisp command to load Obvius and its dependencies.
+The depnedencies will be downloaded from the internet only once and compiled. This may take a while. 
+If the source code changes the dependencies will be automatically renewed.
 
 #+begin_src lisp
 (ql:quickload "obvius")
 #+end_src
 
-
-[[images/install/017_obv_install.png]]
+[[file:images/install/038_obv_terminal_install.jpg]]
 
 You will see a lot of downloads and compiling. After all went well you should see following screen.
 
-[[images/install/018_obv_install.png]]
-
+[[file:images/install/039_obv_terminal_install.jpg]]
 
 Now switch into the Obvius package by typing
 
@@ -285,8 +180,8 @@ Now switch into the Obvius package by typing
 
 and press RETURN.
 
+[[file:images/install/040_obv_terminal_install.jpg]]
 
-[[images/install/019_obv_install.png]]
 
 You should see that the prompt has changed to OBV>. Now load some test images from the obvius source code.
 
@@ -294,22 +189,18 @@ You should see that the prompt has changed to OBV>. Now load some test images fr
 (make-test-images)
 #+end_src
 
+[[file:images/install/041_obv_terminal_install.jpg]]
 
-[[images/install/020_obv_install.png]]
-
-Now test the grapics backend by displaying one of the images. Type
+The graphics Backend is for now (Jan 2020) only configured to work correctly from SLIME or SLY. But to test
+it from the terminal type:
 
 #+begin_src lisp
-(display einstein)
+(bt:make-thread #'(lambda () (display einstein)))
 #+end_src
-
-
-[[images/install/021_obv_install.png]]
 
 and press RETURN. After that you should see somthing like that:
 
+[[file:images/install/042_obv_terminal_install.jpg]]
 
-[[images/install/022_obv_install.png]]
-
-
+If you want to use Obvius you should install Emacs and SLIME or SLY.
 From here you should walk through the tutorials.
