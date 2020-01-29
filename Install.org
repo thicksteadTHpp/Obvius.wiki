@@ -26,7 +26,7 @@ We need to install
 
 If you are on Ubuntu open up a terminal and type
 
-[[file:images/install/025_obv_terminal_install.jpg]]
+[[images/install/025_obv_terminal_install.jpg]]
 
 install sbcl
 #+begin_src 
@@ -34,7 +34,7 @@ install sbcl
 #+end_src
 
 
-[[file:images/install/026_obv_terminal_install.jpg]]
+[[images/install/026_obv_terminal_install.jpg]]
 
 
 *** Quicklisp
@@ -70,7 +70,7 @@ open a terminal and type:
   sbcl
 #+end_src
 
-[[file:images/install/027_obv_terminal_install.jpg]]
+[[images/install/027_obv_terminal_install.jpg]]
 
 
 in sbcl type
@@ -79,7 +79,7 @@ in sbcl type
   (load "quicklisp.lisp")
 #+end_src
 
-[[file:images/install/028_obv_terminal_install.jpg]]
+[[images/install/028_obv_terminal_install.jpg]]
 
 install quicklisp via
 
@@ -87,10 +87,10 @@ install quicklisp via
   (quicklisp-quickstart:install)
 #+end_src
 
-[[file:images/install/029_obv_terminal_install.jpg]]
+[[images/install/029_obv_terminal_install.jpg]]
 
 
-[[file:images/install/030_obv_terminal_install.jpg]]
+[[images/install/030_obv_terminal_install.jpg]]
 
 and finally to load quicklisp every time you start sbcl
 
@@ -98,7 +98,7 @@ and finally to load quicklisp every time you start sbcl
   (ql:add-to-init-file)
 #+end_src
 
-[[file:images/install/031_obv_terminal_install.jpg]]
+[[images/install/031_obv_terminal_install.jpg]]
 
 close sbcl by 
 
@@ -106,7 +106,7 @@ close sbcl by
   (quit)
 #+end_src
 
-[[file:images/install/032_obv_terminal_install.jpg]]
+[[images/install/032_obv_terminal_install.jpg]]
 
 
 *** Load Obvius
@@ -120,7 +120,7 @@ projects
 cd quicklisp/local-projects/
 #+end_src
 
-[[file:images/install/033_obv_terminal_install.jpg]]
+[[images/install/033_obv_terminal_install.jpg]]
 
 then copy the following command or type it
 
@@ -128,13 +128,13 @@ then copy the following command or type it
    git clone https://github.com/thicksteadTHpp/Obvius.git
 #+end_src
 
-[[file:images/install/034_obv_terminal_install.jpg]]
+[[images/install/034_obv_terminal_install.jpg]]
 
 
 This will download the Obvius source files to a place where Quicklisp can find it.
 
 
-[[file:images/install/034_obv_terminal_install.jpg]]
+[[images/install/034_obv_terminal_install.jpg]]
 
 *** Start Obvius
 
@@ -151,10 +151,10 @@ then start SBCL by
 sbcl
 #+end_src
 
-[[file:images/install/036_obv_terminal_install.jpg]]
+[[images/install/036_obv_terminal_install.jpg]]
 
 
-[[file:images/install/037_obv_terminal_install.jpg]]
+[[images/install/037_obv_terminal_install.jpg]]
 
 I SBCL type the following quicklisp command to load Obvius and its dependencies.
 The depnedencies will be downloaded from the internet only once and compiled. This may take a while. 
@@ -164,11 +164,11 @@ If the source code changes the dependencies will be automatically renewed.
 (ql:quickload "obvius")
 #+end_src
 
-[[file:images/install/038_obv_terminal_install.jpg]]
+[[images/install/038_obv_terminal_install.jpg]]
 
 You will see a lot of downloads and compiling. After all went well you should see following screen.
 
-[[file:images/install/039_obv_terminal_install.jpg]]
+[[images/install/039_obv_terminal_install.jpg]]
 
 Now switch into the Obvius package by typing
 
@@ -180,7 +180,7 @@ Now switch into the Obvius package by typing
 
 and press RETURN.
 
-[[file:images/install/040_obv_terminal_install.jpg]]
+[[images/install/040_obv_terminal_install.jpg]]
 
 
 You should see that the prompt has changed to OBV>. Now load some test images from the obvius source code.
@@ -189,7 +189,7 @@ You should see that the prompt has changed to OBV>. Now load some test images fr
 (make-test-images)
 #+end_src
 
-[[file:images/install/041_obv_terminal_install.jpg]]
+[[images/install/041_obv_terminal_install.jpg]]
 
 The graphics Backend is for now (Jan 2020) only configured to work correctly from SLIME or SLY. But to test
 it from the terminal type:
@@ -200,7 +200,7 @@ it from the terminal type:
 
 and press RETURN. After that you should see somthing like that:
 
-[[file:images/install/042_obv_terminal_install.jpg]]
+[[images/install/042_obv_terminal_install.jpg]]
 
 If you want to use Obvius you should install Emacs and SLIME or SLY.
 From here you should walk through the tutorials.
